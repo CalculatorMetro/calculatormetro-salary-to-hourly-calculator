@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salary to Hourly Calculator — Calculator Metro</title>
+<meta name="description" content="Free salary to hourly calculator by Calculator Metro. Convert an annual salary to an hourly wage.">
+<style>body{font-family:Arial,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#222}h1{color:#0b5ed7}label{display:block;margin:12px 0 4px}input{padding:8px;width:100%;box-sizing:border-box}button{margin-top:16px;padding:10px 18px;background:#0b5ed7;color:#fff;border:0;cursor:pointer}#result{margin-top:20px;font-size:1.2em;font-weight:bold}</style>
+</head>
+<body>
+<h1>Salary to Hourly Calculator</h1>
+<p>Convert your annual salary into an hourly wage. Free online calculators for math, finance, health and everyday life at <a href="https://calculatormetro.com">Calculator Metro</a>.</p>
+<label for="salary">Annual salary ($)</label>
+<input id="salary" type="number" value="60000">
+<label for="hours">Hours worked per week</label>
+<input id="hours" type="number" value="40">
+<label for="weeks">Weeks worked per year</label>
+<input id="weeks" type="number" value="52">
+<button onclick="calc()">Calculate hourly wage</button>
+<p id="result"></p>
+<script>
+function calc(){var s=parseFloat(document.getElementById('salary').value)||0;var h=parseFloat(document.getElementById('hours').value)||40;var w=parseFloat(document.getElementById('weeks').value)||52;var hourly=s/(h*w);document.getElementById('result').textContent='Your hourly wage is $'+hourly.toFixed(2)+' per hour.';}
+calc();
+</script>
+<p>Visit <a href="https://calculatormetro.com">Calculator Metro</a> for more free calculators.</p>
+</body>
+</html>
